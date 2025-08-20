@@ -1,0 +1,16 @@
+[package]
+name = "billboard"
+version = "1.0.0"
+authors = []
+
+[addresses]
+billboard_address = "0xa46471bcb97091bb00e0e7f0cf5a0116d5c23b3ae1bbcc6d33085255decc37e7"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
